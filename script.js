@@ -1,10 +1,10 @@
-// Botón de tema claro/oscuro
-const toggleThemeBtn = document.getElementById('toggleTheme');
-toggleThemeBtn.addEventListener('click', () => {
+// Modo oscuro/claro con el switch
+const darkModeToggle = document.getElementById('darkModeToggle');
+darkModeToggle.addEventListener('change', () => {
   document.body.classList.toggle('dark');
 });
 
-// Botón de mostrar más información
+// Botón mostrar/ocultar información
 const toggleInfoBtn = document.getElementById('toggleInfo');
 const extraInfo = document.getElementById('extraInfo');
 
