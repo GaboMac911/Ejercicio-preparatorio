@@ -1,0 +1,84 @@
+/* Reset y fuente base */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Estilo modo oscuro */
+body.dark {
+  background: #222;
+  color: #f4f4f4;
+}
+
+header {
+  text-align: left;
+  font-size: 0.9rem;
+  margin: 20px;
+  color: inherit;
+}
+header a {
+  text-decoration: none;
+  color: #0056a3;
+}
+header a:hover {
+  text-decoration: underline;
+}
+header button {
+  margin-left: 20px;
+  padding: 5px 10px;
+  border: none;
+  background: #0056a3;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+header button:hover {
+  background: #003f73;
+}
+
+/* Tarjeta principal */
+.card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 0 auto;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background: inherit;
+  color: inherit;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Información */
+.info p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+.info strong {
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Imagen circular */
+.imagen img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #eee;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
