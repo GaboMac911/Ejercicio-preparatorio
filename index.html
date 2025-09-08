@@ -7,7 +7,30 @@
     <link rel="stylesheet" href="styles.css">
   </head>
 <body>
-<!--- Encabezado con descripción -->
+
+  <!-- Switch Dark/Light Mode -->
+  <div class="theme-toggle">
+    <label class="switch">
+      <span class="sun">
+        <!-- icono sol -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <g fill="#ffd43b">
+            <circle r="5" cy="12" cx="12"></circle>
+            <path d="m21 13h-1a1 1 0 0 1 0-2h1a1 1 0 0 1 0 2zm-17 0h-1a1 1 0 0 1 0-2h1a1 1 0 0 1 0 2z..."></path>
+          </g>
+        </svg>
+      </span>
+      <span class="moon">
+        <!-- icono luna -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+          <path d="m223.5 32c-123.5 0-223.5 100.3-223.5 224s100 224 223.5 224c60.6 0 115.5-24.2..."></path>
+        </svg>
+      </span>
+      <input type="checkbox" class="input" id="darkModeToggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
 <header>
     <p>
       Descripción de un animal por
@@ -19,28 +42,34 @@
 <!-- Contenedor principal -->
 <main class="card">
 
-    <section class="info">
-      <p><strong>Nombre común:</strong> Gato montés</p>
-      <p><strong>Nombre científico:</strong> <em>Felis silvestris</em></p>
-      <p><strong>Clase:</strong> Mamífero</p>
-      <p><strong>Vida media en libertad:</strong> 12 a 14 años</p>
-      <p><strong>Tamaño:</strong> 45 a 80 cm de longitud corporal</p>
-      <p><strong>Peso:</strong> De 3 a 8 kilos</p>
+  <!-- Sección de texto -->
+  <section class="info">
+    <p><strong>Nombre común:</strong> Gato montés</p>
+    <p><strong>Nombre científico:</strong> <em>Felis silvestris</em></p>
+    <p><strong>Clase:</strong> Mamífero</p>
+    <p><strong>Vida media en libertad:</strong> 12 a 14 años</p>
+    <p><strong>Tamaño:</strong> 45 a 80 cm de longitud corporal</p>
+    <p><strong>Peso:</strong> De 3 a 8 kilos</p>
 
-      <!-- Botón para mostrar más información -->
-      <button id="toggleInfo">Ver más información</button>
-      <p id="extraInfo" style="display:none;">
+    <!-- Botón con tooltip -->
+    <div class="tooltip-container">
+      <button class="custom-btn btn-2">Leer más</button>
+      <div class="tooltip-text">
         El gato montés es un felino sigiloso y solitario que habita bosques y montañas de Europa, Asia y África. 
         Se diferencia del gato doméstico por su contextura más robusta, su cola gruesa y un pelaje con rayas oscuras.
-      </p>
-    </section>
+      </div>
+    </div>
+  </section>
 
-<!-- Imagen del animal -->
-<section class="imagen">
-      <img src="IMAGES/images.webp" alt="Gato montés">
-</section>
+  <!-- Imagen del animal -->
+  <section class="imagen">
+    <img src="IMAGES/images.webp" alt="Gato montés">
+  </section>
 
 </main>
+
+  <!-- Enlace al archivo JS -->
+  <script src="script.js"></script>
 
 </body>
 </html>
